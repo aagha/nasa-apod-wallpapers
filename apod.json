@@ -43,75 +43,9 @@
  },
  {
   "location": "APOD",
-  "title": "Arp 78: Peculiar Galaxy in Aries",
-  "author": "Robert Eder",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/NGC772_Robert_Eder.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Desert Stairway to Heaven",
-  "author": "Julien Looten",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/Stairway2Heaven_Looten_6750.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "V-G-R",
-  "author": "Apostolos Kyriazis",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Noctilucent Clouds over Sweden",
-  "author": "V. Höfer, D. Večerník & B. Večerníková",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/NocClouds_Hofer_6048.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Mars and the Beehive Under an Aurora",
-  "author": "Petr Horálek (Institute of Physics in Opava), Josef Kujal, Vojan Höfer",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/2026_10_10_PZ_Jesličky_01_1500px.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Harvest Moon with Erupting Mount Etna",
-  "author": "Dario Giannobile",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/Harvest%20Moon%20Trail%20With%20Venus%20Belt%20and%20Erupting%20Mount%20Etna%204%20LD.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Tranquility and Serenity",
-  "author": "Image Credit & Copyright: Nyêrdson Ferreira",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/TranquilitySerenity2048.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Gigantic Jet Over the Tatacoa Desert",
-  "author": "Image Credit & Copyright: Mario Vargas Text: Keighley Rockcliffe ( NASA GSFC , UMBC CSST , CRESST II )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/red_sprite.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Sky Turns Above Paranal",
-  "author": "Osvaldo Castillo",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/TheSkyTurnsAboveParanal.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "M42: The Great Nebula in Orion",
-  "author": "Roberto Palaia",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/OrionSword_Palaia_2000.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Rosetta's Selfie",
-  "author": "ESA/Rosetta/Philae/CIVA",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/ESA_Rosetta_Philae_CIVA_141007.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "M27: The Dumbbell Nebula",
-  "author": "Image Credit & Copyright: Francesco Antonucci",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/M27_antonucci_3090.jpg?w=1920"
+  "title": "Milky Way Urban Style",
+  "author": "Image Credit & Copyright: Shingoo Lee",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/MilkyWaySeoulShingooLee.jpg?w=1920"
  },
  {
   "location": "APOD",
@@ -121,327 +55,15 @@
  },
  {
   "location": "APOD",
-  "title": "Shadow and Rainbow",
-  "author": "Image Credit & License: Dave Loschiavo",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/ShadowandRainbow_Loschiavo.jpg?w=1920"
+  "title": "Mars and the Beehive Under an Aurora",
+  "author": "Petr Horálek (Institute of Physics in Opava), Josef Kujal, Vojan Höfer",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/2026_10_10_PZ_Jesličky_01_1500px.png?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Jupiter and the Moons",
-  "author": "Chirag Upreti",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/JupiterMoons_Upreti_3105.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Haunting the Cepheus Flare",
-  "author": "Mirko Tondinelli",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/CepheusFlare_Tondinelli.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Eagle Nebula and Friends",
-  "author": "Image Credit & Copyright: Emmanuel Delgadillo Text: Keighley Rockcliffe ( NASA GSFC , UMBC CSST , CRESST II )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Jupiter and Venus from Earth",
-  "author": "Image Credit & Copyright: Marek Nikodem ( PPSAE )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/JupiterPersonVenus_Nikodem_960.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "RCW 86: Historical Supernova Remnant",
-  "author": "Image Credit & Copyright: David Cowland",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/RCW86Final2048.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "AR 4478: Giant Sunspot Group",
-  "author": "Image Credit & Copyright: Alfredo Vidal Pérez",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/AR4478_vidal_960.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Supernova Remnant Pa 30",
-  "author": "International Gemini Observatory/NOIRLab/NSF/AURA. Acknowledgment: PI: T. Cunningham (Center for Astrophysics - Harvard & Smithsonian). Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab).",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/noirlab2624a.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Leonid Meteors Through Orion",
-  "author": "Luo Hongyang",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Leonids2022_Hongyang_2880.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Analemma over the Callanish Stones",
-  "author": "Giuseppe Petricca",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/CallanishAnalemma_Petricca_1280.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "NGC 7635: The Bubble Nebula",
-  "author": "Paweł Piechnik",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/Bubble_Piechnik_1616.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Large Magellanic Cloud",
-  "author": "Monica Mesa",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/LMC.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Where Your Elements Came From",
-  "author": "NASA GSFC's SVS",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/ElementOrigins2_svs_6000.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Galaxy NGC 474: Shells and Star Streams",
-  "author": "Image Credit & License: CFHT , Coelum , MegaCam , J.-C. Cuillandre ( CFHT ) & G. A. Anselmi ( Coelum )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/NGC474_CfhtCoelum_1500.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Pelican Nebula in Gas, Dust, and Stars",
-  "author": "Mark Killion",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/Pelican_Killion_4800.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "LDN 1295: The Giraffe Nebula",
-  "author": "Alessandro Merga",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/LDN1295_giraffe.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "A Zodiacal Night",
-  "author": "Neelam and Ajay Talwar (TWAN)",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/2026-09-09ZodiacalLightHSP.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Nebulous Realm of WR 134",
-  "author": "Image Credit & Copyright: Luigi Morrone and Telescope Live",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/WR134morrone2048.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Unusually Smooth Sections of Asteroid Itokawa",
-  "author": "Image Credit: JAXA , ISAS",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/itokawa07_hayabusa_1080.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "NGC 4449: Small Galaxy, Big Impact",
-  "author": "NASA, ESA, A. Aloisi (STScI/ESA), and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/irregular/NGC%204449.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Comet 220P in Outburst",
-  "author": "Spilios Asimakopoulos",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Comet220P_SA_4104.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "M83: The Southern Pinwheel",
-  "author": "Aldo Zanetti",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/M83_Final2_1x.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "A Medium-Sized Solar Flare",
-  "author": "Mario Cogo",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/solar_M_flare.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Eclipse and the Stork",
-  "author": "Włodzimierz Bubak",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/eclipse_stork.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Total Solar Eclipse from Greenland",
-  "author": "Aditya Madhavan",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/TSE2026DR_Madhaven.jpeg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Cotton Candy Clouds of Rho Ophiuchi",
-  "author": "Image Credit & Copyright: Ángel Molina Text: Keighley Rockcliffe ( NASA GSFC , UMBC CSST , CRESST II )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/rho_ophiuchi_1024.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Starry Night II",
-  "author": "Image Credit & Copyright: Rodrigo Guerra , Original Painting: Vincent van Gogh",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/StarryNight2_Guerra_960.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Venus and Jupiter: Conjunction from Avebury",
-  "author": "Image Credit & Copyright: Josh Dury",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/CosmicKissTheCoveAveburyDury.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "A Messier Moment for Tempel 2",
-  "author": "Dan Bartlett",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/10P_Tempel2_Globular_M30_20260729_DEBartlett.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "A Complete Auroral Oval from SMILE",
-  "author": "ESA, CAS, SMILE, UVI",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/Smile_s_first_ultraviolet_footage_shows_auroral_substorm-1.jpeg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Galaxies Battle in the NGC 7771 Group",
-  "author": "Roberto Marinoni",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/NGC7771group_Marinoni_1179.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "M104: The Sombrero Galaxy's Tidal Streams",
-  "author": "Engelbert Vollmer",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/M104_Vollmer_4222.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Selfie at Vera Rubin Ridge",
-  "author": "Image Credit: NASA, JPL-Caltech, MSSS - Panorama: Andrew Bodrov",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/Sol1943CuriosityBodrov.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "A New Lunar Crater: McGetchin",
-  "author": "NASA/GSFC/Intuitive Machines",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/content_mcgetchin_after.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Eclipse Pair",
-  "author": "Gwenaël Blanck",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/2026-08_12and28-EclipsePair.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Elephant's Trunk in Cepheus",
-  "author": "Eddie Sgarbossa",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/IMG_5201_sgarbossa.jpeg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Charon: Moon of Pluto",
-  "author": "Image Credit: NASA , Johns Hopkins Univ./APL , Southwest Research Institute , U.S. Naval Observatory",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/Charon-Neutral-Bright-Release.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Supermoon Versus Micromoon",
-  "author": "Image Credit: Soumyadeep Mukherjee",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/SuperMicroMoon_Mukherjee_3000.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Three Galaxies in Pavo",
-  "author": "Image Credit & Copyright: Mike Selby",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/NGC6769LRGBcropAZ-1500-20-May-2026.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Ghosts of Five Supernovas",
-  "author": "Stephane Vetter, Yann Sainty",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/5SNR_Auriga_2000.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Hydra Cluster of Galaxies",
-  "author": "Image Credit & Copyright: Rafael Sampaio",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/HydraClusterSampaio.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Major Fireball Meteor",
-  "author": "Ollie Taylor",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/meteor2017_Taylor_1200.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Apollo 17 VIP Site Anaglyph",
-  "author": "Gene Cernan, Apollo 17, NASA; Anaglyph by Erik van Meijgaarden",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Vela Supernova Remnant",
-  "author": "Image Credit & Copyright: José Mtanous",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/Vela_Mtanous_2900.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Stickney Crater",
-  "author": "HiRISE, MRO, LPL (U. Arizona), NASA",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/PSP_007769_9010_IRB_Stickney.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Sibling Supernova Remnants",
-  "author": "Image Credit: NASA Goddard Space Flight Center and M. Michailidis et al. 2026; optical: DSS ; infrared: NASA / WISE / JPL - Caltech / UCLA ; ultraviolet: NASA / Swift Text: Cecilia Chirenti ( NASA GSFC , UMCP , CRESST II )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/sibling_supernovae.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Comet R3 PanSTARRS Through Time",
-  "author": "Image Credit & Copyright: Jakub Kuřák & Martin Mašek ( FZU of the Czech Academy of Sciences )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/R3Tails_Kurak_1973.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Triple Shockwave from Sun Crossing Rocket",
-  "author": "Image Credit & Copyright: John Winkopp ( WAI Media )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/TripleSunShock_Winkopp_1108.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Perseids over a Little Planet",
-  "author": "Marcin Rosadziński",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/A_Planet_of_Meteors.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Solar Eclipses and Culture",
-  "author": "Javier Castro",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Escalera_XT30-Eclipse-total-sol_v2.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Bright Perseids from Sweden",
-  "author": "P-M Hedén (Clear Skies, TWAN)",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/PerseidsAPOD_P-MHeden.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Colors of the Moon",
-  "author": "Marcella Giulia Pace",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/MoonColors_Pace_960.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "The Saturn System Smörgåsbord",
-  "author": "Tom Williams",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/2026-09-21-2349_3-TW-RGB-Sat2_1.5x_Labelled.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Andromeda in Southern Spring",
-  "author": "Lucy Yunxi Hu",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/APOD_Lucy.jpg?w=1920"
+  "title": "Moons, Rings, Shadows, Clouds: Saturn (Cassini)",
+  "author": "Image Credit: NASA , JPL-Caltech , Space Science Institute",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/SaturnRingsMoons_Cassini_960.jpg?w=1920"
  },
  {
   "location": "APOD",
@@ -451,69 +73,141 @@
  },
  {
   "location": "APOD",
-  "title": "Moon, Venus and Spica Meet",
+  "title": "Unusually Smooth Sections of Asteroid Itokawa",
+  "author": "Image Credit: JAXA , ISAS",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/itokawa07_hayabusa_1080.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Complete Sharpless Catalog: 313 Nebulas",
+  "author": "Bing Xin",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/sharpless_catalog.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "RCW 86: Historical Supernova Remnant",
+  "author": "Image Credit & Copyright: David Cowland",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/RCW86Final2048.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Arp 78: Peculiar Galaxy in Aries",
+  "author": "Robert Eder",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/NGC772_Robert_Eder.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Solar Eclipses and Culture",
+  "author": "Javier Castro",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Escalera_XT30-Eclipse-total-sol_v2.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Three Galaxies in Pavo",
+  "author": "Image Credit & Copyright: Mike Selby",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/NGC6769LRGBcropAZ-1500-20-May-2026.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "JWST Images The Lion's Head Nebula",
+  "author": "Image: NASA, ESA, CSA, STScI; Image Processing: Alyssa Pagan (STScI)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/08/STScI-01KX6D0XBHSYP7Q1EM5QTC43RP.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Nā ʻUhane Māhoe Huki Pū i ke Ola",
+  "author": "Image Credit: International Gemini Observatory / NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/noirlab2621a.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Tranquility and Serenity",
+  "author": "Image Credit & Copyright: Nyêrdson Ferreira",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/TranquilitySerenity2048.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Apollo 12 and Surveyor 3",
+  "author": "Apollo 12, Alan Bean - Stereo Image Copyright: Kevin Frank",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/KF-ApAn48-7133-4.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Total Solar Eclipse Over Spain",
+  "author": "Ruiyu Zhang",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/total_eclipse_spain26.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "A Complete Auroral Oval from SMILE",
+  "author": "ESA, CAS, SMILE, UVI",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/Smile_s_first_ultraviolet_footage_shows_auroral_substorm-1.jpeg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "NGC 3660 and Burçin's Galaxy",
+  "author": "Image Credit & Copyright: Adam Block , El Sauce Obs.",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/Ngc3660Burcin_Block_960.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Perseids over a Little Planet",
+  "author": "Marcin Rosadziński",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/A_Planet_of_Meteors.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Eclipse and the Stork",
   "author": "Włodzimierz Bubak",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/conjunction-bubak.jpg?w=1920"
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/eclipse_stork.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "A Long Cloud on Mars",
-  "author": "ESA, DLR, FU Berlin; Processing & License: J. Cowart",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/MonsCloud_MarsExpress_1920.jpg?w=1920"
+  "title": "Cosmic Latte: The Average Color of the Universe",
+  "author": "Karl Glazebrook & Ivan Baldry (JHU)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/CosmicLatte_jhu_960_annotated.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Treble Clef: Unusual X-ray Hot Radio Source",
-  "author": "X-ray: NASA/CXC/INAF-IRA/A. Botteon et al.; Infrared: UKIDSS-GPS; Radio: ASTRONLOFAR; Image processing: NASA/CXC/SAO/N. Wolk",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/trebleclef.jpg?w=1920"
+  "title": "An Anticrepuscular Rainbow Fan",
+  "author": "Aurelia Degli Esposti",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/AntiRainbow_Esposti_5120.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Thackeray's Globules",
-  "author": "Image Credit & Copyright: John Hayes",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/ThackerayGlobs_Hayes_2664.jpg?w=1920"
+  "title": "Comet R3 PanSTARRS Through Time",
+  "author": "Image Credit & Copyright: Jakub Kuřák & Martin Mašek ( FZU of the Czech Academy of Sciences )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/R3Tails_Kurak_1973.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Dark Matter in a Simulated Universe",
-  "author": "Tom Abel & Ralf Kaehler (KIPAC , SLAC), AMNH",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2021/october/DarkMatter_KipacAmnh_1200.jpg?w=1920"
+  "title": "Andromeda Through Gas and Dust",
+  "author": "Image Credit & Copyright: Nick Fritz Text: Keighley Rockcliffe ( NASA GSFC , UMBC CSST , CRESST II )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/andromeda_1024.png?w=1920"
  },
  {
   "location": "APOD",
-  "title": "A Collision of Galaxy Clusters",
-  "author": "Image Credit: X-ray: NASA / CXC / CfA / C. Watson et al. ; Optical: PanSTARRS ; Image Processing: NASA / CXC / SAO / N. Wolk and P. Edmonds Text: Cecilia Chirenti ( NASA GSFC , UMCP , CRESST II )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/a2029.jpg?w=1920"
+  "title": "Messier 24: Sagittarius Star Cloud",
+  "author": "Image Credit & Copyright: Chuck Ayoub",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/M24.png?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Mars Marathon by Perseverance",
-  "author": "Image Credit: NASA , LPL (U. Arizona) , MRO , HiRISE",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg?w=1920"
+  "title": "A Golden Corona Eclipse",
+  "author": "Rui Santos (Living Impressions)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/GoldCorona_Santos_960.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "The Milky Way over Manhattan",
-  "author": "Jason Kurth, Ty Buckley",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/Manhattan%20Milkyway.jpg?w=1920"
+  "title": "Shadow and Rainbow",
+  "author": "Image Credit & License: Dave Loschiavo",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/ShadowandRainbow_Loschiavo.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "M82: Galaxy with a Supergalactic Wind",
-  "author": "Image Credit: NASA , ESA , CSA , A. Smercina (STScI, Tufts), T. Williams (U. Manchester); Image Processing: A. Pagan (STScI)",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/M82_HubbleWebb_5000.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "A Daytime Eclipse: Moon Occults Venus",
-  "author": "Arnaud Mariat",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/MoonVenus_Mariat_1410.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Possible Supernova Remnant in Galactic Center",
-  "author": "Image Credit & Copyright: X-ray: NASA / CXC / UCLA / Z. Zhu et al.; ESA / XMM-Newton ; Optical: PanSTARRS ; Radio: MeerKAT ; Image Processing: NASA / CXC / SAO / L. Frattare and P. Edmonds Text: Cecilia Chirenti ( NASA GSFC , UMCP , CRESST II )",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/sgrc_lg.jpg?w=1920"
+  "title": "Milky Way versus Aurora",
+  "author": "Guillaume Scheib",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/GalaxyVsAurora_Scheib_960.jpg?w=1920"
  },
  {
   "location": "APOD",
@@ -529,33 +223,165 @@
  },
  {
   "location": "APOD",
-  "title": "3D 67P",
-  "author": "ESA , Rosetta , MPS , OSIRIS - Stereo Anaglyph: Philippe Lamy and The Team",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/anaglyph-NAC_2015-07-25T06.28.48.742Z_lamy.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Flying Saucer Crash Lands in Utah Desert",
-  "author": "Image Credit: USAF 388th Range Sqd., Genesis Mission , NASA",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/Genesisimpact_nasa_960.jpg?w=1920"
- },
- {
-  "location": "APOD",
-  "title": "Rigel and the Witch Head Nebula",
-  "author": "Piotr Czerski",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/WitchHead_Czerski_3000.jpg?w=1920"
- },
- {
-  "location": "APOD",
   "title": "Contemplating the Sun",
   "author": "Steven Gilbert",
   "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/sunsilhouettes_gilbert_1024.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Three Galaxy Pairs",
-  "author": "Rafael Sampaio",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Three3GalaxyPairs_Sampaio_2784.jpg?w=1920"
+  "title": "Anticrepuscular Rays over Sicily",
+  "author": "Image Credit & Copyright: Marcella Giulia Pace Text: Cecilia Chirenti ( NASA GSFC , UMCP , CRESST II )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/crepuscular2.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Galaxy NGC 474: Shells and Star Streams",
+  "author": "Image Credit & License: CFHT , Coelum , MegaCam , J.-C. Cuillandre ( CFHT ) & G. A. Anselmi ( Coelum )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/NGC474_CfhtCoelum_1500.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Eagle Nebula and Friends",
+  "author": "Image Credit & Copyright: Emmanuel Delgadillo Text: Keighley Rockcliffe ( NASA GSFC , UMBC CSST , CRESST II )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "A Daytime Eclipse: Moon Occults Venus",
+  "author": "Arnaud Mariat",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/MoonVenus_Mariat_1410.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Possible Supernova Remnant in Galactic Center",
+  "author": "Image Credit & Copyright: X-ray: NASA / CXC / UCLA / Z. Zhu et al.; ESA / XMM-Newton ; Optical: PanSTARRS ; Radio: MeerKAT ; Image Processing: NASA / CXC / SAO / L. Frattare and P. Edmonds Text: Cecilia Chirenti ( NASA GSFC , UMCP , CRESST II )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/sgrc_lg.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Venus and Jupiter: Conjunction from Avebury",
+  "author": "Image Credit & Copyright: Josh Dury",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/CosmicKissTheCoveAveburyDury.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Charon: Moon of Pluto",
+  "author": "Image Credit: NASA , Johns Hopkins Univ./APL , Southwest Research Institute , U.S. Naval Observatory",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/Charon-Neutral-Bright-Release.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Saturn System Smörgåsbord",
+  "author": "Tom Williams",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/2026-09-21-2349_3-TW-RGB-Sat2_1.5x_Labelled.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Where Your Elements Came From",
+  "author": "NASA GSFC's SVS",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/ElementOrigins2_svs_6000.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Horns of Venus",
+  "author": "Thierry Legault",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/venus_20261024a.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "NGC 4372 and the Dark Doodad",
+  "author": "Alessandro Cipolat Bares",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/DARK-DOODAD_2048.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Perseids from Perseus",
+  "author": "Jakub Kuřák",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Perseids_karuk_3000.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Mostly Perseids",
+  "author": "Jakub Koukal (Valašské Meziříčí Observatory)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/allsky_CEMeNt_Aug12-13final_pretty_8bit.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "A New Lunar Crater: McGetchin",
+  "author": "NASA/GSFC/Intuitive Machines",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/content_mcgetchin_after.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "LDN 1295: The Giraffe Nebula",
+  "author": "Alessandro Merga",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/LDN1295_giraffe.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "M42: The Great Nebula in Orion",
+  "author": "Roberto Palaia",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/OrionSword_Palaia_2000.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Hydra Cluster of Galaxies",
+  "author": "Image Credit & Copyright: Rafael Sampaio",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/HydraClusterSampaio.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Voyager's Neptune",
+  "author": "Assembly/Processing - Rolf Olsen, Data - Voyager 2, NASA Planetary Data System",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Neptune-South-Pole-Voyager-2_2327x1670.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Mirrored Meteor and Milky Way",
+  "author": "Jeff Dai (TWAN)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/MilkyWayMeteorLSTJeffDai.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Earth's Shadow Visualized with Lunar Eclipses",
+  "author": "Tim Martin",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/EarthShadow_Martin_4000.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "NGC 4449: Small Galaxy, Big Impact",
+  "author": "NASA, ESA, A. Aloisi (STScI/ESA), and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/irregular/NGC%204449.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Dueling Bands over the Atacama Desert",
+  "author": "Image Credit & Copyright: Julien Looten",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/ZodiMw_Looten_960.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "NGC 3576: The Statue of Liberty Nebula",
+  "author": "Image Credit & Copyright: Logan Carpenter",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/LibertyNeb_Carpenter_1830.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "A Long Cloud on Mars",
+  "author": "ESA, DLR, FU Berlin; Processing & License: J. Cowart",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/MonsCloud_MarsExpress_1920.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Comet 220P in Outburst",
+  "author": "Spilios Asimakopoulos",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Comet220P_SA_4104.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Colorful Aurora over Icelandic Waterfall",
+  "author": "Victor Lima",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Aurora_over_Fall.jpg?w=1920"
  },
  {
   "location": "APOD",
@@ -565,15 +391,135 @@
  },
  {
   "location": "APOD",
-  "title": "The Horsehead and Flame Nebulas",
-  "author": "Mark E. Killion",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Horsehead_Nebula_Killion.jpg?w=1920"
+  "title": "Webb's View of M64",
+  "author": "NASA, CSA, ESA, F. Belfiore (ESO), J. Lee (STScI), A. Leroy (OSU), and D. Thilker (JHU); Processing: G. Kober (NASA/Catholic University)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/M64_Webb.jpg?w=1920"
  },
  {
   "location": "APOD",
-  "title": "Hubble: Decagon Around Saturn's South Pole",
-  "author": "NASA, ESA, STScI, HST; A. Sánchez-Lavega (UPV), A. Simon (NASA-GSFC), M. Wong (UC Berkeley); Processing: A. Pagan (STScI)",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/SaturnDecagon_Hubble_960.jpg?w=1920"
+  "title": "Jupiter and the Moons",
+  "author": "Chirag Upreti",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/JupiterMoons_Upreti_3105.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Dark Matter in a Simulated Universe",
+  "author": "Tom Abel & Ralf Kaehler (KIPAC , SLAC), AMNH",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2021/october/DarkMatter_KipacAmnh_1200.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Mermaid Nebula Supernova Remnant",
+  "author": "Image Credit & Copyright: Data acquisition: Sy Ming Wong; Processing: Guangyan Gao Text: Cecilia Chirenti ( NASA GSFC , UMCP , CRESST II )",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/Mermaid.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "New Ghosts Revealed in Cassiopeia",
+  "author": "Louis Leroux-Géré, Thibault Rouillée, Vincent Martin, Cédric de Decker (Starfront Observatories)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/IC63.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Curious Cometary Knots  in the Helix Nebula",
+  "author": "Image: NASA, ESA, CSA, STScI; Image Processing: Alyssa Pagan (STScI)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/01/STScI-01KCMAMZ8ZSMRTR9KKD8Y6EMRJ.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Rubin's COSMOS Field",
+  "author": "NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/noirlab2618b.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Bright Perseids from Sweden",
+  "author": "P-M Hedén (Clear Skies, TWAN)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/PerseidsAPOD_P-MHeden.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Saturn's Iapetus: Painted Moon",
+  "author": "Image Credit: NASA , ESA , JPL , SSI , Cassini Imaging Team",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/iapetus4_cassini_4100.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Vaporizing Meteor Photobombs the Lacerta Nebula",
+  "author": "Tom Burnett",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/MeteorGecko_Burnett_4944.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Ghosts of Five Supernovas",
+  "author": "Stephane Vetter, Yann Sainty",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/5SNR_Auriga_2000.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Galaxies Battle in the NGC 7771 Group",
+  "author": "Roberto Marinoni",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/NGC7771group_Marinoni_1179.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Eye in the Sky: The Milky Way over Lençóis",
+  "author": "Ignacio Fernández",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Thor's Helmet",
+  "author": "Image Credit & Copyright: Josep Drudis , Christian Sasse",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/Thor_Drudis_4389.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "M27: The Dumbbell Nebula",
+  "author": "Image Credit & Copyright: Francesco Antonucci",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/M27_antonucci_3090.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Messier 33: The Triangulum Galaxy",
+  "author": "George Chatzifrantzis",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/m33m14_rasa3NM.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Night on a Spooky Planet",
+  "author": "Stéphane Vetter (Nuits sacrées)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/Hverir_Vetter_1300.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Total Solar Eclipse from Greenland",
+  "author": "Aditya Madhavan",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/TSE2026DR_Madhaven.jpeg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Sky Turns Above Paranal",
+  "author": "Osvaldo Castillo",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/TheSkyTurnsAboveParanal.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Daytime Moon Meets Evening Star",
+  "author": "Image Credit & Copyright: Debra Ceravolo",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/Venus_Moon_2026_06_17.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "A Medium-Sized Solar Flare",
+  "author": "Mario Cogo",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/solar_M_flare.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Horsehead and Flame Nebulas",
+  "author": "Mark E. Killion",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Horsehead_Nebula_Killion.jpg?w=1920"
  },
  {
   "location": "APOD",
@@ -583,9 +529,15 @@
  },
  {
   "location": "APOD",
-  "title": "Total Solar Eclipse Over Spain",
-  "author": "Ruiyu Zhang",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/total_eclipse_spain26.jpg?w=1920"
+  "title": "Milky Way over Yellowstone",
+  "author": "Dave Lane",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/mwyellowstone_lane_1800.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Treble Clef: Unusual X-ray Hot Radio Source",
+  "author": "X-ray: NASA/CXC/INAF-IRA/A. Botteon et al.; Infrared: UKIDSS-GPS; Radio: ASTRONLOFAR; Image processing: NASA/CXC/SAO/N. Wolk",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/trebleclef.jpg?w=1920"
  },
  {
   "location": "APOD",
@@ -595,8 +547,56 @@
  },
  {
   "location": "APOD",
-  "title": "Vaporizing Meteor Photobombs the Lacerta Nebula",
-  "author": "Tom Burnett",
-  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/MeteorGecko_Burnett_4944.jpg?w=1920"
+  "title": "Eagle Nebula Pillars in Infrared from Hubble",
+  "author": "Image Credit: NASA , ESA , Hubble , HLA ; Processing: Luis Romero Ventura",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/M16Ir_HubbleRomero_2786.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Rigel and the Witch Head Nebula",
+  "author": "Piotr Czerski",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/WitchHead_Czerski_3000.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Eclipse Pair",
+  "author": "Gwenaël Blanck",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/2026-08_12and28-EclipsePair.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Pathfinder on Mars",
+  "author": "Image Credit: Mars Pathfinder , JPL , NASA",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/july/PIA00621.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "A Zodiacal Night",
+  "author": "Neelam and Ajay Talwar (TWAN)",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/2026-09-09ZodiacalLightHSP.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Nebulous Realm of WR 134",
+  "author": "Image Credit & Copyright: Luigi Morrone and Telescope Live",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/may/WR134morrone2048.jpg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "The Elephant's Trunk in Cepheus",
+  "author": "Eddie Sgarbossa",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/IMG_5201_sgarbossa.jpeg?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Rosetta's Selfie",
+  "author": "ESA/Rosetta/Philae/CIVA",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/ESA_Rosetta_Philae_CIVA_141007.png?w=1920"
+ },
+ {
+  "location": "APOD",
+  "title": "Supernumerary Rainbows over New Jersey",
+  "author": "John Entwistle",
+  "url_img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/SupernumeraryRainbows_Entwistle_1362.jpg?w=1920"
  }
 ]
